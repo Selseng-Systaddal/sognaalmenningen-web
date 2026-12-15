@@ -42,7 +42,7 @@ Opne så:
 ## 5. Push til GitHub
 
 Git er allereie initialisert med ein commit ("initial setup") og remote er sett til
-`https://github.com/systaddal/sognaalmenningen-web.git`. Du treng berre å autentisere
+`https://github.com/Selseng-Systaddal/sognaalmenningen-web.git`. Du treng berre å autentisere
 og pushe (eg har ikkje tilgang til GitHub-kontoen din):
 
 ```
